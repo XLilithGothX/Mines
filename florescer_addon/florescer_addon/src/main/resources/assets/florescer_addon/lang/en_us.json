@@ -1,0 +1,5 @@
+{
+  "spell.florescer_addon.florescer": "Bloom",
+  "spell.florescer_addon.florescer.guide": "Makes the targeted block bloom like bone meal: bare grass spreads vegetation around it, and saplings, flowers and crops grow in the area.",
+  "spell.florescer_addon.florescer.radius": "Radius: %s blocks"
+}
